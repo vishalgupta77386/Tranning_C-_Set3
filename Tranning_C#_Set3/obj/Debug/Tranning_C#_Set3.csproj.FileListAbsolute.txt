@@ -1,0 +1,7 @@
+C:\Users\Vishal\OneDrive\Desktop\MVC\Tranning_C#_Set3\Tranning_C#_Set3\bin\Debug\Tranning_C#_Set3.exe.config
+C:\Users\Vishal\OneDrive\Desktop\MVC\Tranning_C#_Set3\Tranning_C#_Set3\bin\Debug\Tranning_C#_Set3.exe
+C:\Users\Vishal\OneDrive\Desktop\MVC\Tranning_C#_Set3\Tranning_C#_Set3\bin\Debug\Tranning_C#_Set3.pdb
+C:\Users\Vishal\OneDrive\Desktop\MVC\Tranning_C#_Set3\Tranning_C#_Set3\obj\Debug\Tranning_C#_Set3.csproj.AssemblyReference.cache
+C:\Users\Vishal\OneDrive\Desktop\MVC\Tranning_C#_Set3\Tranning_C#_Set3\obj\Debug\Tranning_C#_Set3.csproj.CoreCompileInputs.cache
+C:\Users\Vishal\OneDrive\Desktop\MVC\Tranning_C#_Set3\Tranning_C#_Set3\obj\Debug\Tranning_C#_Set3.exe
+C:\Users\Vishal\OneDrive\Desktop\MVC\Tranning_C#_Set3\Tranning_C#_Set3\obj\Debug\Tranning_C#_Set3.pdb
